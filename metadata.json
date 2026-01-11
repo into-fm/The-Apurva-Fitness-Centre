@@ -1,0 +1,19 @@
+{
+  "name": "The Apurva Fitness Centre",
+  "short_name": "Apurva Fit",
+  "description": "Premium fitness PWA for The Apurva Kempinski. Features QR access, class booking, progress tracking, and staff management tools.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&q=80&w=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#c5a880"
+}
